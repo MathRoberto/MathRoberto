@@ -1,58 +1,159 @@
-<div align="center">
+ <div align="center">
 
-<img src="./assets/matheus-roberto-banner.svg" alt="Matheus Roberto — Developer Profile" width="100%" />
+<img src="./assets/matheus-roberto-banner.jpg" width="100%" alt="Matheus Roberto — Personal Universe"/>
 
-<br/>
+# MATHEUS ROBERTO
 
-[![GitHub](https://img.shields.io/badge/GitHub-MathRoberto-18131F?style=for-the-badge&logo=github&logoColor=C4A7FF)](https://github.com/MathRoberto)
-[![Projects](https://img.shields.io/badge/OPEN%20SOURCE-Projects-18131F?style=for-the-badge&logo=github&logoColor=C4A7FF)](https://github.com/MathRoberto?tab=repositories)
-[![CurseForge](https://img.shields.io/badge/CURSEFORGE-Published-18131F?style=for-the-badge&logo=curseforge&logoColor=F0A64B)](https://www.curseforge.com/wow/addons/wow-bilingual-maps)
+### Curious mind. Strategic player. Builder of things.
 
-<br/>
+`EXPLORATION` · `STORIES` · `STRATEGY` · `TECHNOLOGY` · `MYSTERY`
 
-**ORACLE HCM DEVELOPER · SOFTWARE BUILDER · CURIOUS BY DEFAULT**
-
-*Building useful things, understanding complex systems, and making technology feel a little more human.*
+[GitHub](https://github.com/MathRoberto) · [Repositories](https://github.com/MathRoberto?tab=repositories)
 
 </div>
 
 ---
 
-## `01` — SYSTEM OVERVIEW
+## ◈ 01 — THE TRAVELER
 
-Hey, I'm **Matheus Roberto**, an Oracle HCM Developer from Brazil.
+I'm Matheus.
 
-My work revolves around enterprise systems, data, automation, and solving problems that don't always have straightforward answers. Outside the Oracle ecosystem, I enjoy building small tools and projects inspired by the things I use and the communities I'm part of.
+A curious mind drawn to fictional worlds, complex systems, meaningful stories, and the little details that make things interesting.
 
-I like understanding how things work beneath the surface — then finding a cleaner way to make them work.
+I enjoy understanding how things work, discovering what lies beneath the surface, exploring different perspectives, and creating things of my own.
 
-> `Curiosity is my favorite debugging tool.`
+I'm fascinated by the stories behind people: their experiences, feelings, fears, motivations, and the things that make them who they are.
 
-## `02` — TECH ARSENAL
+Sometimes that curiosity leads to code. Sometimes to another game, an unexpected theory, a new project, or a conversation that goes much deeper than planned.
 
-<div align="center">
+**I believe there's always another world worth discovering.**
 
-◈ ORACLE HCM CLOUD
+---
 
-Core HR · Benefits · Absence Management · Compensation · Workforce Structures
+## ◈ 02 — THE ARCHIVES
 
-◈ AUTOMATION & CONFIGURATION
+*A collection of worlds that left their mark.*
 
-Fast Formula · Value Sets · Descriptive Flexfields (DFF) · Autocomplete Rules · Business Rules
+### 🎮 GAME WORLDS
 
-◈ DATA & INTEGRATIONS
+| GAME | PLACE IN MY STORY |
+|:--|:--|
+| **Mass Effect 2** | My all-time favorite. The Normandy, its crew, difficult choices and unforgettable journeys. |
+| **Persona 5** | Identity, psychology, relationships and style. |
+| **World of Warcraft** | Exploration, fantasy, lore and countless adventures across Azeroth. |
+| **Grand Theft Auto IV** | Liberty City, complex characters and a story that stays with you. |
+| **League of Legends** | Strategy, mechanics and competition. ADC main. |
 
-HCM Extracts · HDL · SQL · REST APIs · Oracle Integration Cloud (OIC)
+**Favorite League champions:** Samira · Kai'Sa · Caitlyn
 
-◈ REPORTING & DEVELOPMENT TOOLS
+**Other adventures:** The Witcher trilogy · Star Citizen · Portal
 
-OTBI · BI Publisher · BI Data Models · Design Studio · Visual Builder Studio (VBS)
+### 📺 STORIES ON SCREEN
 
-</div>
+`Doctor Who` · `Supernatural` · `Grey's Anatomy` · `The Vampire Diaries`
 
-</div>
+Different worlds, different perspectives, complicated relationships, mystery and stories about what makes people human.
 
-## `03` — FEATURED PROJECTS
+### ✦ ANIME & ANIMATION
+
+**Fullmetal Alchemist: Brotherhood**
+
+My favorite anime. A story about sacrifice, consequences, human connections and the things that cannot simply be brought back.
+
+Other universes I love:
+
+- **Hunter × Hunter** — Nen, strategy, restrictions, creativity and the beauty of well-designed systems.
+- **JoJo's Bizarre Adventure** — Stands, unconventional abilities and unpredictable battles.
+- **Voltron** — teamwork, responsibility and the five legendary Lions.
+
+### 🧩 OTHER DIMENSIONS
+
+- **Ordem Paranormal** — mystery, investigation and the unknown. Affinity: Morte.
+- **Vampire: The Masquerade** — identity, secrets, factions and moral ambiguity.
+- **The Witcher** — a special place for Triss Merigold.
+- **Portal** — puzzles, dark humor and GLaDOS.
+
+---
+
+## ◈ 03 — CHARACTER RECORDS
+
+<details>
+<summary><b>◈ CLASSIFIED FILE — SUBJECT 001</b> · Click to access</summary>
+
+<br/>
+
+```text
+IDENTITY: MATHEUS ROBERTO
+CLASS: EXPLORER / STRATEGIST
+STATUS: ALWAYS CURIOUS
+KNOWN ALIGNMENT: UNKNOWN
+```
+
+**CORE ATTRIBUTES**
+
+| ATTRIBUTE | DESCRIPTION |
+|:--|:--|
+| Curiosity | Understanding what lies beneath the surface. |
+| Strategy | Observe. Analyze. Make your move. |
+| Exploration | Finding meaning in unfamiliar worlds. |
+| Empathy | Understanding the stories behind people. |
+| Creativity | Connecting ideas that don't usually meet. |
+
+**PASSIVE TRAIT — DEEP CURIOSITY**
+
+An unusual interest in the inner worlds of others: their feelings, experiences, fears, and desires.
+
+**COMBAT PHILOSOPHY**
+
+Information is valuable. Observation comes before action. Risk is calculated, not blindly avoided.
+
+</details>
+
+<details>
+<summary><b>◈ NEN RESEARCH FILE</b> · Hunter × Hunter</summary>
+
+<br/>
+
+```text
+SUBJECT: MATHEUS
+RESEARCH STATUS: ONGOING
+PRIMARY INTEREST: STRATEGY & INFORMATION
+```
+
+A fascination with abilities that have rules, restrictions, trade-offs and clever applications.
+
+The most interesting power isn't necessarily the strongest one. It's the one used in the most unexpected way.
+
+</details>
+
+<details>
+<summary><b>◈ ARCHIVED MEMORY — THE EQUIVALENT EXCHANGE</b> · FMAB</summary>
+
+<br/>
+
+Some things have a price. Some choices have consequences. And some losses teach us what truly matters.
+
+**A reminder:** not everything can be restored, and that makes what we have worth protecting.
+
+</details>
+
+---
+
+## ◈ 04 — SIDE QUESTS
+
+*Not everything needs to be a main quest.*
+
+- **PC & Hardware:** Building, upgrading, optimizing and customizing computers.
+- **Music:** Spotify, playlists and personalizing digital experiences.
+- **Automotive:** Cars, mechanics and understanding machines.
+- **Technology:** Automation, experimentation and making things work better.
+- **Gaming:** Exploring mechanics, discovering stories and occasionally getting competitive.
+
+---
+
+## ◈ 05 — THE WORKSHOP
+
+*Things I've built along the way.*
 
 <table>
 <tr>
@@ -60,74 +161,140 @@ OTBI · BI Publisher · BI Data Models · Design Studio · Visual Builder Studio
 
 ### 🎧 Spicetify Autoplay
 
-**A small extension that brings Spotify back to life.**
+A Spicetify extension that automatically resumes the last playback when Spotify opens.
 
-Automatically resumes the last playback when Spotify opens, while avoiding unnecessary play commands if the player is already running.
+**Technologies:** JavaScript · Spicetify
 
-`JavaScript` `Spicetify` `Spotify`
-
-[**↗ Explore repository**](https://github.com/MathRoberto/spicetify-autoplay)
+[**Explore repository ↗**](https://github.com/MathRoberto/spicetify-autoplay)
 
 </td>
 <td width="50%" valign="top">
 
 ### 🗺️ WoW Bilingual Maps
 
-**A multilingual companion for World of Warcraft maps.**
+A World of Warcraft addon that displays location names in another language while keeping your game client in your preferred language.
 
-Hover over a zone, city, or subzone to see its name in your game language alongside additional languages — without drawing over the map.
+**Technologies:** Lua · WoW Addon API
 
-`Lua` `World of Warcraft` `Localization`
+[**GitHub repository ↗**](https://github.com/MathRoberto/Wow-Bilingual-Maps)
 
-[**↗ GitHub repository**](https://github.com/MathRoberto/Wow-Bilingual-Maps)  
-[**↗ Published on CurseForge**](https://www.curseforge.com/wow/addons/wow-bilingual-maps)
+[**Published on CurseForge ↗**](https://www.curseforge.com/wow/addons/wow-bilingual-maps)
 
 </td>
 </tr>
 </table>
 
-## `04` — GITHUB ANALYTICS
+### CURRENT TOOLBOX
+
+`Oracle HCM` · `SQL` · `Fast Formula` · `HCM Extracts` · `HDL` · `OTBI` · `BI Publisher` · `JavaScript` · `Lua`
+
+---
+
+## ◈ 06 — ACTIVITY LOG
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=MathRoberto&show_icons=true&hide_border=true&bg_color=0D0B14&title_color=C4A7FF&icon_color=A78BFA&text_color=D8D1E5&rank_icon=github" alt="Matheus Roberto's GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MathRoberto&layout=compact&hide_border=true&bg_color=0D0B14&title_color=C4A7FF&text_color=D8D1E5" alt="Most used programming languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=MathRoberto&show_icons=true&hide_border=true&bg_color=0D0B14&title_color=C4A7FF&icon_color=A78BFA&text_color=D8D1E5&rank_icon=github" alt="GitHub statistics"/>
 
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=MathRoberto&hide_border=true&background=0D0B14&ring=A78BFA&fire=C4A7FF&currStreakLabel=C4A7FF&sideLabels=D8D1E5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=938AA5" alt="GitHub contribution streak" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MathRoberto&layout=compact&hide_border=true&bg_color=0D0B14&title_color=C4A7FF&text_color=D8D1E5" alt="Most used languages"/>
 
 </div>
 
-## `05` — BEYOND THE TERMINAL
+---
 
-A few things that make the person behind the commits:
+## ◈ 07 — PERSONAL RELICS
 
-- **Curiosity:** I enjoy exploring how people, systems, and ideas work.
-- **Strategy:** I like observing, connecting information, and finding a thoughtful approach.
-- **A little purple everywhere:** some things don't need an explanation.
+*Somewhere between memories, stories and unfinished journeys.*
 
 <details>
-<summary><b>✦ A note to self</b></summary>
+<summary><b>✦ RELIC 001 — THE NORMANDY LOG</b> · Mass Effect</summary>
+
 <br/>
 
-`Memento mori. Memento vivere.`
+Not every journey is defined by its destination.
 
-Remember that things end. Remember to live while they last.
+Sometimes the people who accompany us become the most important part of the story.
+
+*Commander, there is always another mission.*
 
 </details>
 
-## `06` — CONNECTION
-
-<div align="center">
-
-**Have an interesting idea, a project, or a problem worth solving?**
-
-[![GitHub](https://img.shields.io/badge/Explore_my_repositories-18131F?style=for-the-badge&logo=github&logoColor=C4A7FF)](https://github.com/MathRoberto?tab=repositories)
-[![CurseForge](https://img.shields.io/badge/Find_me_on_CurseForge-18131F?style=for-the-badge&logo=curseforge&logoColor=F0A64B)](https://www.curseforge.com/wow/addons/wow-bilingual-maps)
+<details>
+<summary><b>✦ RELIC 002 — THE UNFINISHED JOURNEY</b> · Doctor Who</summary>
 
 <br/>
 
-<sub>MATHEUS ROBERTO · PERSONAL DEVELOPER ENVIRONMENT · BUILT WITH CURIOSITY</sub>
+The universe is bigger than we can imagine.
+
+There will always be another place, another time, another mystery waiting to be discovered.
+
+*Never stop exploring.*
+
+</details>
+
+<details>
+<summary><b>✦ RELIC 003 — BEHIND THE MASK</b> · Persona 5</summary>
+
+<br/>
+
+Who are we when nobody is watching?
+
+Identity is complicated. The masks we wear can hide us, protect us, or help us discover who we really are.
+
+</details>
+
+<details>
+<summary><b>✦ RELIC 004 — THE FINAL REMINDER</b> · Personal Philosophy</summary>
+
+<br/>
+
+# MEMENTO MORI.
+
+# MEMENTO VIVERE.
+
+Remember that you will die.
+
+Remember to live.
+
+Not every journey needs to be understood before it begins.
+
+Some are worth taking simply because they exist.
+
+</details>
+
+<details>
+<summary><b>✦ SECRET ENDING — YOU FOUND IT</b> · Unknown origin</summary>
+
+<br/>
+
+There is no achievement for reaching the end of this page.
+
+No final boss. No completion percentage.
+
+Just a collection of things that make a person who they are.
+
+**Thanks for taking the time to explore.**
+
+`END OF ARCHIVE — OR MAYBE NOT.`
+
+</details>
+
+---
+
+## ◈ 08 — CONNECTION ESTABLISHED
+
+<div align="center">
+
+**Thanks for exploring my universe.**
+
+If something here caught your attention, feel free to explore my repositories.
+
+[![GitHub](https://img.shields.io/badge/EXPLORE_REPOSITORIES-18131F?style=for-the-badge&logo=github&logoColor=C4A7FF)](https://github.com/MathRoberto?tab=repositories)
+
+[![CurseForge](https://img.shields.io/badge/WOW_BILINGUAL_MAPS-18131F?style=for-the-badge&logo=curseforge&logoColor=F0A64B)](https://www.curseforge.com/wow/addons/wow-bilingual-maps)
+
+*There are always more worlds beyond the horizon.*
+
+<sub>MATHEUS ROBERTO · PERSONAL UNIVERSE · BUILT WITH CURIOSITY</sub>
 
 </div>
