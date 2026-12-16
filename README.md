@@ -1,6 +1,6 @@
  <div align="center">
 
-<img src="./assets/matheus-roberto-banner.jpg" width="100%" alt="Matheus Roberto — Personal Universe"/>
+<img src="./assets/matheus-roberto-banner.svg" width="100%" alt="Matheus Roberto — Personal Universe"/>
 
 # MATHEUS ROBERTO
 
