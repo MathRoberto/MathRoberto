@@ -1,12 +1,12 @@
-<div align="right">
-  <a href="[https://github.com/MathRoberto/MathRoberto/blob/main/README.pt.md](https://github.com/MathRoberto/MathRoberto/blob/main/README.pt.md)">
-    <img src="[https://img.shields.io/badge/](https://img.shields.io/badge/)🇧🇷_PORTUGUÊS-LER_EM_PORTUGUÊS-18131F?style=for-the-badge&labelColor=0D0B14&color=C4A7FF" alt="Ler em Português"/>
-  </a>
-</div>
-
 <div align="center">
 
 <img src="./assets/matheus-roberto-banner.svg" width="100%" alt="Matheus Roberto — Personal Universe"/>
+
+<br/><br/>
+
+<a href="https://github.com/MathRoberto/MathRoberto/blob/main/README.pt.md">
+  <img src="https://img.shields.io/badge/IDIOMA-LER_EM_PORTUGUÊS-18131F?style=for-the-badge&labelColor=0D0B14&color=C4A7FF" alt="Ler em Português"/>
+</a>
 
 # MATHEUS ROBERTO
 
@@ -200,9 +200,9 @@ A World of Warcraft addon that displays location names in another language while
 
 <div align="center">
 
-<img height="165" src="[https://github-readme-stats.vercel.app/api?username=MathRoberto&show_icons=true&hide_border=true&bg_color=0D0B14&title_color=C4A7FF&icon_color=A78BFA&text_color=D8D1E5&rank_icon=github](https://github-readme-stats.vercel.app/api?username=MathRoberto&show_icons=true&hide_border=true&bg_color=0D0B14&title_color=C4A7FF&icon_color=A78BFA&text_color=D8D1E5&rank_icon=github)" alt="GitHub statistics"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=MathRoberto&show_icons=true&hide_border=true&bg_color=0D0B14&title_color=C4A7FF&icon_color=A78BFA&text_color=D8D1E5&rank_icon=github" alt="GitHub statistics"/>
 
-<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=MathRoberto&layout=compact&hide_border=true&bg_color=0D0B14&title_color=C4A7FF&text_color=D8D1E5](https://github-readme-stats.vercel.app/api/top-langs/?username=MathRoberto&layout=compact&hide_border=true&bg_color=0D0B14&title_color=C4A7FF&text_color=D8D1E5)" alt="Most used languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MathRoberto&layout=compact&hide_border=true&bg_color=0D0B14&title_color=C4A7FF&text_color=D8D1E5" alt="Most used languages"/>
 
 </div>
 

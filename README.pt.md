@@ -1,12 +1,12 @@
-<div align="right">
-  <a href="[https://github.com/MathRoberto/MathRoberto](https://github.com/MathRoberto/MathRoberto)">
-    <img src="[https://img.shields.io/badge/](https://img.shields.io/badge/)🇺🇸_ENGLISH-READ_IN_ENGLISH-18131F?style=for-the-badge&labelColor=0D0B14&color=C4A7FF" alt="Read in English"/>
-  </a>
-</div>
-
 <div align="center">
 
 <img src="./assets/matheus-roberto-banner.svg" width="100%" alt="Matheus Roberto — Universo Pessoal"/>
+
+<br/><br/>
+
+<a href="https://github.com/MathRoberto/MathRoberto">
+  <img src="https://img.shields.io/badge/LANGUAGE-READ_IN_ENGLISH-18131F?style=for-the-badge&labelColor=0D0B14&color=C4A7FF" alt="Read in English"/>
+</a>
 
 # MATHEUS ROBERTO
 
@@ -200,9 +200,9 @@ Um addon para World of Warcraft que exibe nomes de locais em outro idioma manten
 
 <div align="center">
 
-<img height="165" src="[https://github-readme-stats.vercel.app/api?username=MathRoberto&show_icons=true&hide_border=true&bg_color=0D0B14&title_color=C4A7FF&icon_color=A78BFA&text_color=D8D1E5&rank_icon=github](https://github-readme-stats.vercel.app/api?username=MathRoberto&show_icons=true&hide_border=true&bg_color=0D0B14&title_color=C4A7FF&icon_color=A78BFA&text_color=D8D1E5&rank_icon=github)" alt="Estatísticas do GitHub"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=MathRoberto&show_icons=true&hide_border=true&bg_color=0D0B14&title_color=C4A7FF&icon_color=A78BFA&text_color=D8D1E5&rank_icon=github" alt="Estatísticas do GitHub"/>
 
-<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=MathRoberto&layout=compact&hide_border=true&bg_color=0D0B14&title_color=C4A7FF&text_color=D8D1E5](https://github-readme-stats.vercel.app/api/top-langs/?username=MathRoberto&layout=compact&hide_border=true&bg_color=0D0B14&title_color=C4A7FF&text_color=D8D1E5)" alt="Linguagens mais usadas"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MathRoberto&layout=compact&hide_border=true&bg_color=0D0B14&title_color=C4A7FF&text_color=D8D1E5" alt="Linguagens mais usadas"/>
 
 </div>
 
