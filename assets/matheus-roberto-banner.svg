@@ -1,0 +1,42 @@
+<svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="40" y1="10" x2="1160" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#100D19"/>
+      <stop offset="0.55" stop-color="#171126"/>
+      <stop offset="1" stop-color="#0B0A11"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="700" y1="30" x2="1120" y2="330" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#B99AFF" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#7545C5" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="80" y1="0" x2="620" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9C7FF"/>
+      <stop offset="1" stop-color="#9168D8"/>
+    </linearGradient>
+    <filter id="blur" x="600" y="-100" width="700" height="600" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="55"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <circle cx="960" cy="170" r="190" fill="url(#glow)" filter="url(#blur)"/>
+  <g opacity=".18" stroke="#B99AFF">
+    <path d="M650 0V360M740 0V360M830 0V360M920 0V360M1010 0V360M1100 0V360"/>
+    <path d="M600 70H1200M600 160H1200M600 250H1200M600 340H1200"/>
+  </g>
+  <g opacity=".55" stroke="#A98AE8">
+    <circle cx="945" cy="176" r="116"/>
+    <circle cx="945" cy="176" r="82" stroke-dasharray="3 10"/>
+    <path d="M945 42V310M811 176H1079" opacity=".45"/>
+  </g>
+  <circle cx="945" cy="176" r="9" fill="#DCCBFF"/>
+  <circle cx="945" cy="176" r="22" stroke="#C3A7FF" stroke-opacity=".7"/>
+  <path d="M945 60L954 82L945 104L936 82L945 60Z" fill="#CBB4FF" opacity=".8"/>
+  <path d="M1061 176L1039 185L1017 176L1039 167L1061 176Z" fill="#A987F0" opacity=".7"/>
+  <text x="76" y="83" fill="#B99AFF" font-family="monospace" font-size="15" letter-spacing="4">PERSONAL DEVELOPER ENVIRONMENT</text>
+  <text x="72" y="170" fill="#F6F1FF" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="-2">MATHEUS ROBERTO</text>
+  <rect x="78" y="198" width="54" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="78" y="244" fill="#D2C5E8" font-family="Arial, Helvetica, sans-serif" font-size="22">Oracle HCM Developer</text>
+  <text x="78" y="282" fill="#9E92B2" font-family="monospace" font-size="14">BUILDING · EXPLORING · LEARNING</text>
+  <text x="78" y="326" fill="#766B87" font-family="monospace" font-size="11" letter-spacing="2">SYSTEM READY  /  PROFILE 01</text>
+  <path d="M1100 55L1112 67L1100 79" stroke="#B99AFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+</svg>

@@ -32,12 +32,23 @@ I like understanding how things work beneath the surface — then finding a clea
 
 <div align="center">
 
-| ORACLE HCM | DEVELOPMENT | DATA & REPORTING |
-|:---:|:---:|:---:|
-| Oracle HCM Cloud | JavaScript | SQL |
-| Fast Formula | Lua | OTBI |
-| HCM Extracts | Python | BI Publisher |
-| HDL |  |  |
+◈ ORACLE HCM CLOUD
+
+Core HR · Benefits · Absence Management · Compensation · Workforce Structures
+
+◈ AUTOMATION & CONFIGURATION
+
+Fast Formula · Value Sets · Descriptive Flexfields (DFF) · Autocomplete Rules · Business Rules
+
+◈ DATA & INTEGRATIONS
+
+HCM Extracts · HDL · SQL · REST APIs · Oracle Integration Cloud (OIC)
+
+◈ REPORTING & DEVELOPMENT TOOLS
+
+OTBI · BI Publisher · BI Data Models · Design Studio · Visual Builder Studio (VBS)
+
+</div>
 
 </div>
 
